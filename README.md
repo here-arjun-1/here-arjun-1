@@ -46,8 +46,6 @@ I'm a backend developer who enjoys building fast, reliable systems in **Go**. Mo
 
 <div align="center">
   <img src="assets/stats.svg" alt="GitHub stats and contribution streak" width="100%" />
-  <br/><br/>
-  <img src="assets/langs.svg" alt="Top languages" width="100%" />
 </div>
 
 <img src="assets/divider.svg" width="100%" />
