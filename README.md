@@ -116,12 +116,6 @@ func main() {
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=here-arjun-1&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117&color=00F7FF&line=8957e5&point=ffffff" width="100%" />
-</div>
-
 ## 🐍 Contribution Snake
 
 <div align="center">
