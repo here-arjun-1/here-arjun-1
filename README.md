@@ -42,6 +42,14 @@ I'm a backend developer who enjoys building fast, reliable systems in **Go**. Mo
 
 <img src="assets/divider.svg" width="100%" />
 
+## Contribution Streak
+
+<div align="center">
+  <img src="assets/stats.svg" alt="Contribution streak" width="100%" />
+</div>
+
+<img src="assets/divider.svg" width="100%" />
+
 ## Contribution Snake
 
 <div align="center">
@@ -74,12 +82,6 @@ I'm a backend developer who enjoys building fast, reliable systems in **Go**. Mo
 <sub>Nov 2026 – Jan 2027</sub>
 - Built the Caisaara chess backend in Go (Gin) with real-time games, matchmaking and tournaments
 - Added voice and video calling with Janus Gateway and deployed 4 containerized services on AWS EC2 with CI/CD
-
-**Backend Developer** · Programming Club
-<sub>May 2026 – Jul 2026</sub>
-- Built backend services for the club portal and event registration, with **400+ participants** registered
-- Improved API response times by **40%** by profiling slow endpoints and optimizing database queries
-- Automated build and deployment with GitHub Actions
 
 <img src="assets/divider.svg" width="100%" />
 
