@@ -42,14 +42,6 @@ I'm a backend developer who enjoys building fast, reliable systems in **Go**. Mo
 
 <img src="assets/divider.svg" width="100%" />
 
-## GitHub Stats
-
-<div align="center">
-  <img src="assets/stats.svg" alt="GitHub stats and contribution streak" width="100%" />
-</div>
-
-<img src="assets/divider.svg" width="100%" />
-
 ## Contribution Snake
 
 <div align="center">
