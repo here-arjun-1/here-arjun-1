@@ -130,7 +130,6 @@ def stats_svg():
 </g>
 </svg>'''
 
-def langs_svg():
     W, H = 820, 150
     tot = sum(langs.values()) or 1
     top = sorted(langs.items(), key=lambda x: -x[1])[:6]
@@ -166,6 +165,5 @@ def langs_svg():
 </svg>'''
 
 open(f"{OUT}/stats.svg", "w", encoding="utf-8").write(stats_svg())
-open(f"{OUT}/langs.svg", "w", encoding="utf-8").write(langs_svg())
 print(dict(stars=stars, commits=commits, prs=prs, issues=issues, repos=n_repos,
            streak=cur_streak, longest=longest_streak, langs=list(langs)[:6]))
