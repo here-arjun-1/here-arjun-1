@@ -81,7 +81,7 @@ I'm a backend developer who enjoys building fast, reliable systems in **Go**. Mo
 **Backend Developer** · Software Incubator, Software Development Center
 <sub>Nov 2026 – Jan 2027</sub>
 - Built the Caisaara chess backend in Go (Gin) with real-time games, matchmaking and tournaments
-- Added voice and video calling with Janus Gateway and deployed 4 containerized services on AWS EC2 with CI/CD
+- Added voice and video calling with Janus Gateway and deployed 4 containerized services on AWS EC2 with CI/CD.
 
 <img src="assets/divider.svg" width="100%" />
 
