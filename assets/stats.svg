@@ -10,14 +10,14 @@
 <rect x=".5" y=".5" width="819" height="189" rx="14" fill="#0d1117" stroke="#30363d"/>
 <text x="410.0" y="34" fill="#c9d1d9" font-size="16" font-weight="600" text-anchor="middle">Contribution Streak</text>
 <g class="in" style="animation-delay:.3s">
-<text x="170" y="116" fill="#c9d1d9" font-size="32" font-weight="700" text-anchor="middle">803</text>
+<text x="170" y="116" fill="#c9d1d9" font-size="32" font-weight="700" text-anchor="middle">804</text>
 <text x="170" y="140" fill="#8b949e" font-size="13" text-anchor="middle">contributions, past year</text>
 </g>
 <circle cx="410" cy="112" r="46" fill="none" stroke="#30363d" stroke-width="6"/>
 <circle class="ring" cx="410" cy="112" r="46" fill="none" stroke="#58a6ff" stroke-width="6" stroke-linecap="round"
- stroke-dasharray="289.0" stroke-dashoffset="241.7" transform="rotate(-90 410 112)"/>
+ stroke-dasharray="289.0" stroke-dashoffset="236.5" transform="rotate(-90 410 112)"/>
 <circle class="pulse" cx="410" cy="112" r="55" fill="none" stroke="#58a6ff"/>
-<text x="410" y="116" fill="#c9d1d9" font-size="34" font-weight="700" text-anchor="middle">9</text>
+<text x="410" y="116" fill="#c9d1d9" font-size="34" font-weight="700" text-anchor="middle">10</text>
 <text x="410" y="136" fill="#8b949e" font-size="12" text-anchor="middle">day streak</text>
 <g class="in" style="animation-delay:.6s">
 <text x="650" y="116" fill="#c9d1d9" font-size="32" font-weight="700" text-anchor="middle">55</text>
