@@ -16,7 +16,7 @@ I'm a backend developer who enjoys building fast, reliable systems in **Go**. Mo
 
 - Building **Caisaara**, a chess backend with 160+ REST endpoints
 - Into real-time systems: matchmaking, spectating, live game state
-- B.Sc. CSE student at AKTU, Ghaziabad
+- B.Tech. 2nd year CSE student at AKTU, Ghaziabad
 - 🥈 2nd place, Code or Die at Invictus '26 (DTU)
 
 <img src="assets/divider.svg" width="100%" />
